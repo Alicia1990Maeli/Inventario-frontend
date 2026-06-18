@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Sistema de Inventario</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>🍷 Sistema de Inventario</h1>
+
+<form id="formulario">
+
+<input
+type="text"
+id="nombre"
+placeholder="Nombre del producto"
+required
+>
+
+<input
+type="number"
+id="cantidad"
+placeholder="Cantidad"
+required
+>
+
+<input
+type="number"
+id="precio"
+placeholder="Precio"
+required
+>
+
+<button type="submit" id="btnGuardar">
+Guardar
+</button>
+
+</form>
+
+<table>
+
+<thead>
+<tr>
+<th>Producto</th>
+<th>Cantidad</th>
+<th>Precio</th>
+<th>Acciones</th>
+</tr>
+</thead>
+
+<tbody id="tablaProductos"></tbody>
+
+</table>
+
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html>
